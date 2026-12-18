@@ -1,0 +1,12 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+Temp/
+llama3-base-model/
+llama3-chatbot-peft/
+*.safetensors
+firebase_key.json
+*firebase-adminsdk*.json
+.env
+.env.*
